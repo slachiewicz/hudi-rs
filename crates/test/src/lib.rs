@@ -615,6 +615,7 @@ pub enum SampleTable {
     V9NestedOrderingField,
     V9NonpartitionedRollback,
     V9TimebasedkeygenEpochmillis,
+    V9TimebasedkeygenHivestyleEpochmicros,
     V9TimebasedkeygenNonhivestyle,
     V9TimebasedkeygenUnixtimestamp,
     V9TxnsComplexMeta,
@@ -686,6 +687,7 @@ impl SampleTable {
             | Self::V9CleanKeepLatestCommits
             | Self::V9CleanKeepLatestFileVersions
             | Self::V9TimebasedkeygenEpochmillis
+            | Self::V9TimebasedkeygenHivestyleEpochmicros
             | Self::V9TimebasedkeygenUnixtimestamp
             | Self::V9LanceNonpartitioned
             | Self::V9LanceTxnsNonpart
